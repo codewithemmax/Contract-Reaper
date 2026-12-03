@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@contractreaper/contracts": "0.0.0",
-    "better-sqlite3": "11.7.0",
+    "better-sqlite3": "12.10.1",
     "express": "4.21.2"
   },
   "devDependencies": {
